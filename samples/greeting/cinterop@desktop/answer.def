@@ -1,0 +1,4 @@
+package = answer
+---
+#define ANSWER_CONSTANT 40
+static inline int compute_answer(int base) { return base + 2; }

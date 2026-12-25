@@ -1,0 +1,6 @@
+modules:
+  - ./kar-publish
+  - ./samples/greeting
+
+plugins:
+  - ./kar-publish
