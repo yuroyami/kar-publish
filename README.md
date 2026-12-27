@@ -137,6 +137,7 @@ The plugin signs the files if `settings.publishing.signArtifacts` is `true`.
 - **Klibs contain the paths of your source files**, in the standard format too. The compiler option
   `-Xklib-relative-path-base=/path/to/your/project` in `settings.kotlin.freeCompilerArgs` makes the paths relative.
 - **Do not publish a library that depends on a local Swift package.** The plugin does not check this.
+- The KAR has a copy of the `LICENSE`, `NOTICE` and `COPYING` files of your project folder.
 - The plugin does not notify klibs.io, also with `notifyKlibsIo: true`.
 
 ## How it works
